@@ -1,0 +1,97 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+/venv/
+/.conda/
+/.conda-env/
+/envs/
+/nutripath_analytics/
+/conda-meta/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+*.env
+!/.env.example
+secrets.toml
+.streamlit/*
+!.streamlit/config.toml
+*.pem
+*.key
+
+# Data
+/data/
+/research_reference/
+/reports/
+/backups/
+/exports/
+/dumps/
+/tmp/
+/temp/
+*.bak.*
+*.old
+*.orig
+*.parquet
+*.feather
+*.jsonl
+*.tsv
+*.pkl
+*.pickle
+*.zip
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+*dump*.sql
+*backup*.sql
+*private*.sql
+*credentials*.json
+*.xlsx
+*.csv
+
+# Trained models
+models/*.pkl
+models/*.joblib
+
+# Keep screenshots private until individually cleared for publication.
+/docs/screenshots/*
+!/docs/screenshots/01-login.png
+!/docs/screenshots/02.1-health-and-nutrition.png
+!/docs/screenshots/02.2-health-and-nutrition.png
+!/docs/screenshots/03.1-personalized-recipes-public.png
+!/docs/screenshots/04.1-recipe-explorer-public.png
+!/docs/screenshots/05-analytics-overview.png
+!/docs/screenshots/06-nutrient-distributions.png
+!/docs/screenshots/07-dietary-categories.png
+!/docs/screenshots/10-data-quality.png
+!/docs/screenshots/11-recommendation-analytics-aggregate.png
+!/docs/screenshots/12-about-nutripath.png
+
+# Local setup scratch files. The reproducible schema is under sql/.
+/database/
+/notebooks/00_environment_test.ipynb
+
+# VS Code
+.vscode/
+.idea/
+
+# Logs
+*.log
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.tmp
+*.bak
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db

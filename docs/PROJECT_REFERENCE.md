@@ -291,7 +291,7 @@ python -s -B -m pytest -q -p no:cacheprovider tests
 
 ## Application screenshots
 
-![Analytics overview with aggregate screening and coverage results](docs/screenshots/05-analytics-overview.png)
+![Analytics Overview](docs/docs/screenshots/05-analytics-overview.png)
 
 <details>
 <summary>Authentication and health assessment</summary>

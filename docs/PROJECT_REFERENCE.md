@@ -333,25 +333,6 @@ python -s -B -m pytest -q -p no:cacheprovider tests
 
 </details>
 
-<details>
-<summary>Statistical analysis and data quality</summary>
-
-![Nutrient distributions](docs/screenshots/06-nutrient-distributions.png)
-
-![Dietary category analysis](docs/screenshots/07-dietary-categories.png)
-
-![Aggregate data quality results](docs/screenshots/10-data-quality.png)
-
-![Recommendation screening funnel and score distribution for a fictional profile](docs/screenshots/11-recommendation-analytics-aggregate.png)
-
-</details>
-
-<details>
-<summary>About NutriPath</summary>
-
-![About NutriPath and research methodology](docs/screenshots/12-about-nutripath.png)
-
-</details>
 
 Source data for the analytical screens: Indian Nutrient Databank (INDB),
 Vijayakumar, Dubasi, Awasthi & Jaacks (2024), *Development of an Indian Food

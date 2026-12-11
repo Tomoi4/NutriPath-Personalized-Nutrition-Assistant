@@ -52,45 +52,6 @@ NutriPath provides an end-to-end nutrition analytics platform featuring:
 - Data quality monitoring
 - Statistical reporting
 
----
-
-## Technologies Used
-
-### Programming & Data Analysis
-- Python
-- Pandas
-- NumPy
-
-### Database
-- MySQL
-- PyMySQL
-
-### Visualisation & Dashboarding
-- Streamlit
-- Altair
-- Vega-Lite
-
-### Analytics Techniques
-- Data Cleaning
-- Statistical Analysis
-- Exploratory Data Analysis (EDA)
-- Recommendation Systems
-- Data Quality Assessment
-
----
-
-## Skills Demonstrated
-
-- Data Cleaning & Transformation
-- SQL Database Design
-- Healthcare Analytics
-- Data Visualisation
-- Dashboard Development
-- Statistical Reporting
-- Recommendation Systems
-- End-to-End Analytics Project Development
-
----
 
 ## Project Outcomes
 
@@ -102,77 +63,47 @@ NutriPath provides an end-to-end nutrition analytics platform featuring:
 - Designed a structured MySQL database for nutrition and recipe management.
 
 ---
-
 ## Application Screenshots
 
-### Analytics Dashboard Overview
-
-The main analytics dashboard provides insights into nutrient distributions, dietary categories, recommendation performance, and data quality monitoring.
-
-![Analytics Overview](screenshots/05-analytics-overview.png)
-
----
-
-### Health & Nutrition Assessment
-
-Users can calculate BMI, estimate calorie requirements, and view recommended nutritional targets.
-
-![Health Assessment](screenshots/02.1-health-and-nutrition.png)
-
----
-
-### Personalized Recommendations
-
-The recommendation engine suggests recipes based on nutritional requirements and dietary preferences while providing explainable recommendation logic.
-
-![Personalized Recommendations](screenshots/03.1-personalized-recipes-public.png)
-
----
-
-### Recipe Discovery
-
-Users can explore recipes, apply dietary filters, and compare nutritional characteristics across food categories.
-
-![Recipe Explorer](screenshots/04.1-recipe-explorer-public.png)
-
----
-
-### Data Quality & Coverage Analysis
-
-The platform includes data quality reporting to improve the transparency and reliability of analytical insights.
-
-![Data Quality](screenshots/10-data-quality.png)
-
----
-
-## Additional Screenshots
+screenshots/05-analytics-overview.png
 
 <details>
-<summary>View Additional Screenshots</summary>
+<summary>Authentication and Health Assessment</summary>
 
-### User Login
+screenshots/01-login.png
 
-![Login](screenshots/01-login.png)
+screenshots/02.1-health-and-nutrition.png
 
-### Nutrition Reference Dashboard
+screenshots/02.2-health-and-nutrition.png
 
-![Nutrition Reference](screenshots/02.2-health-and-nutrition.png)
+</details>
 
-### Nutrient Distribution Analysis
+<details>
+<summary>Personalized Recommendations and Recipe Discovery</summary>
 
-![Nutrient Distribution](screenshots/06-nutrient-distributions.png)
+screenshots/03.1-personalized-recipes-public.png
 
-### Dietary Category Analysis
+screenshots/04.1-recipe-explorer-public.png
 
-![Dietary Categories](screenshots/07-dietary-categories.png)
+</details>
 
-### Recommendation Analytics
+<details>
+<summary>Statistical Analysis and Data Quality</summary>
 
-![Recommendation Analytics](screenshots/11-recommendation-analytics-aggregate.png)
+screenshots/06-nutrient-distributions.png
 
-### About NutriPath
+screenshots/07-dietary-categories.png
 
-![About NutriPath](screenshots/12-about-nutripath.png)
+screenshots/10-data-quality.png
+
+screenshots/11-recommendation-analytics-aggregate.png
+
+</details>
+
+<details>
+<summary>About NutriPath</summary>
+
+screenshots/12-about-nutripath.png
 
 </details>
 

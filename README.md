@@ -1,58 +1,227 @@
-# NutriPath – AI-Powered Personalized Nutrition Assistant
+# NutriPath – Personalized Indian Nutrition Assistant
 
 ## Project Overview
 
-NutriPath is an AI-powered nutrition assistant designed to help users explore personalized nutrition recommendations based on their health profile, dietary preferences and nutritional requirements.
+NutriPath is a healthcare-focused nutrition analytics application built using Python, Streamlit, and MySQL. The application helps users analyse nutritional requirements, explore Indian recipes, and discover personalised food recommendations through an explainable recommendation system.
 
-The project focuses on Indian foods and nutrition standards to make nutrition information and meal recommendations more relevant to Indian users.
+The project demonstrates data cleaning, database management, statistical analysis, dashboard development, and healthcare analytics using real-world nutrition data.
+
+---
 
 ## Problem Statement
 
-General nutrition applications may not adequately account for Indian dietary patterns, regional food choices and India-specific nutritional recommendations.
+Nutrition datasets often contain inconsistent serving sizes, missing values, and complex nutrient information that can be difficult for users to interpret.
 
-NutriPath aims to address this by combining nutritional data, personalized calculations and food recommendations in an interactive application.
+Most food recommendation systems provide recommendations without explaining how those recommendations are generated.
 
-## Key Features
+NutriPath addresses these challenges by:
+- Standardising and analysing Indian nutrition data
+- Providing personalised health assessments
+- Offering transparent and explainable recipe recommendations
+- Visualising nutritional insights through interactive dashboards
+- Monitoring data quality and analytical reliability
 
-- **Health Profile:** Uses user information to support personalized nutrition calculations.
-- **BMI and Energy Assessment:** Calculates BMI and estimates daily energy requirements.
-- **Nutrient Requirements:** Uses nutritional recommendations to assess daily nutrient needs.
-- **Indian Food Nutrition:** Works with Indian food composition data.
-- **Food and Recipe Recommendations:** Helps users explore food options based on nutritional requirements.
-- **Interactive Application:** Provides a user-friendly interface through Streamlit.
+---
 
-## Nutrition Standards and Data Sources
+## Solution
 
-The project considers Indian nutrition references, including:
+NutriPath provides an end-to-end nutrition analytics platform featuring:
 
-- ICMR–NIN Recommended Dietary Allowances and Estimated Average Requirements
-- Indian Food Composition Tables (IFCT)
-- FSSAI resources and food-related guidance
+### Health Assessment
+- BMI classification using Indian standards
+- Daily calorie requirement estimation
+- BMR calculation
+- Nutrition reference guidance
 
-## Tools & Technologies
+### Recipe Discovery
+- Indian recipe exploration
+- Dietary preference filters
+- Food category filtering
+- Nutritional comparisons
 
+### Recommendation Engine
+- Rule-based nutrition recommendations
+- Weighted nutrition scoring
+- Explainable recommendation logic
+- Dietary compatibility screening
+
+### Analytics Dashboard
+- Nutrient distribution analysis
+- Dietary category comparisons
+- Recommendation insights
+- Data quality monitoring
+- Statistical reporting
+
+---
+
+## Technologies Used
+
+### Programming & Data Analysis
 - Python
-- Streamlit
-- MySQL
 - Pandas
 - NumPy
-- Excel-based nutrition datasets
+
+### Database
+- MySQL
+- PyMySQL
+
+### Visualisation & Dashboarding
+- Streamlit
+- Altair
+- Vega-Lite
+
+### Analytics Techniques
+- Data Cleaning
+- Statistical Analysis
+- Exploratory Data Analysis (EDA)
+- Recommendation Systems
+- Data Quality Assessment
+
+---
 
 ## Skills Demonstrated
 
-- Data processing and validation
-- Database integration
-- Nutritional data analysis
-- Calculation and recommendation logic
-- Python application development
-- Data-driven problem solving
+- Data Cleaning & Transformation
+- SQL Database Design
+- Healthcare Analytics
+- Data Visualisation
+- Dashboard Development
+- Statistical Reporting
+- Recommendation Systems
+- End-to-End Analytics Project Development
 
-## Project Structure and Documentation
+---
 
-The repository contains the application source code, supporting datasets and project resources.
+## Project Outcomes
 
-For detailed implementation notes, nutritional calculations, methodology, database design, validation and project decisions, see the [Project Reference](docs/PROJECT_REFERENCE.md).
+- Built a nutrition analytics platform using real-world food composition data.
+- Developed an explainable recommendation engine for recipe suggestions.
+- Created interactive dashboards for nutrition and dietary analysis.
+- Performed statistical analysis and data quality assessment on nutrition datasets.
+- Implemented user authentication and personalised health assessment features.
+- Designed a structured MySQL database for nutrition and recipe management.
 
-## Limitations
+---
 
-Nutrition estimates and recommendations are intended for informational purposes and should not replace professional medical or dietetic advice. Results depend on the accuracy and completeness of the available food data and user-provided information.
+## Application Screenshots
+
+### Analytics Dashboard Overview
+
+The central dashboard provides insights into nutrition metrics, dietary categories, recommendation performance, and data quality.
+
+![Analytics Overview](screenshots/05-analytics-overview.png)
+
+---
+
+### Health & Nutrition Assessment
+
+Users can calculate BMI, estimate calorie requirements, and view personalised nutrition information.
+
+![BMI and Nutrition Assessment](screenshots/02.1-health-and-nutrition.png)
+
+---
+
+### Personalised Recommendations
+
+The recommendation engine suggests recipes based on nutritional requirements and dietary preferences.
+
+![Personalised Recommendations](screenshots/03.1-personalized-recipes-public.png)
+
+---
+
+### Recipe Explorer
+
+Users can discover Indian recipes and compare nutritional characteristics.
+
+![Recipe Explorer](screenshots/04.1-recipe-explorer-public.png)
+
+---
+
+### Data Quality Analysis
+
+The data quality dashboard provides transparency into coverage, missing values, and dataset reliability.
+
+![Data Quality Dashboard](screenshots/10-data-quality.png)
+
+---
+
+## Additional Screenshots
+
+<details>
+<summary>View Additional Screenshots</summary>
+
+### Login Page
+
+![Login Screen](screenshots/01-login.png)
+
+### Nutrition Reference Dashboard
+
+![Nutrition Reference](screenshots/02.2-health-and-nutrition.png)
+
+### Nutrient Distribution Analysis
+
+![Nutrient Distribution](screenshots/06-nutrient-distributions.png)
+
+### Dietary Category Analysis
+
+![Dietary Categories](screenshots/07-dietary-categories.png)
+
+### Recommendation Analytics
+
+![Recommendation Analytics](screenshots/11-recommendation-analytics-aggregate.png)
+
+### About NutriPath
+
+![About NutriPath](screenshots/12-about-nutripath.png)
+
+</details>
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart LR
+    A[Nutrition Dataset] --> B[Data Cleaning & Validation]
+    B --> C[MySQL Database]
+    C --> D[Analytics Engine]
+    D --> E[Recommendation System]
+    D --> F[Interactive Dashboards]
+    E --> F
+```
+
+---
+
+## Project Structure
+
+```text
+app/               Streamlit application
+src/nutrition/     Recommendation & analytics logic
+scripts/           Data processing utilities
+sql/               Database schema & SQL queries
+tests/             Project tests
+docs/              Documentation & screenshots
+```
+
+---
+
+## Detailed Documentation
+
+For complete technical documentation, methodology, database design, recommendation logic, data preparation process, statistical analysis, and research references:
+
+📄 **[Full Project Documentation](docs/PROJECT_REFERENCE.md)**
+
+---
+
+## Data Sources & References
+
+- Indian Nutrient Databank (INDB)
+- ICMR-NIN Dietary Reference Standards
+- USDA FoodData Central
+- UK Composition of Foods Integrated Dataset (CoFID)
+
+---
+
+## Educational Disclaimer
+
+This project was developed for educational, analytical, and portfolio purposes. It is not intended to replace professional medical or dietary advice.

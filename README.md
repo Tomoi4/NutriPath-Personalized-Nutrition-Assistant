@@ -63,62 +63,67 @@ NutriPath provides an end-to-end nutrition analytics platform featuring:
 - Designed a structured MySQL database for nutrition and recipe management.
 
 ---
+
 ## Application Screenshots
 
-screenshots/05-analytics-overview.png
+![Analytics Overview](screenshots/05-analytics-overview.png)
 
 <details>
 <summary>Authentication and Health Assessment</summary>
 
-screenshots/01-login.png
+![Login with empty credentials](screenshots/01-login.png)
 
-screenshots/02.1-health-and-nutrition.png
+![BMI and energy estimates for a fictional demonstration profile](screenshots/02.1-health-and-nutrition.png)
 
-screenshots/02.2-health-and-nutrition.png
+![Daily nutrient references for a fictional demonstration profile](screenshots/02.2-health-and-nutrition.png)
 
 </details>
 
 <details>
 <summary>Personalized Recommendations and Recipe Discovery</summary>
 
-screenshots/03.1-personalized-recipes-public.png
+![Personalized recommendation controls and fictional saved assessment](screenshots/03.1-personalized-recipes-public.png)
 
-screenshots/04.1-recipe-explorer-public.png
+![Indian recipe explorer controls](screenshots/04.1-recipe-explorer-public.png)
 
 </details>
 
 <details>
 <summary>Statistical Analysis and Data Quality</summary>
 
-screenshots/06-nutrient-distributions.png
+![Nutrient distributions](screenshots/06-nutrient-distributions.png)
 
-screenshots/07-dietary-categories.png
+![Dietary category analysis](screenshots/07-dietary-categories.png)
 
-screenshots/10-data-quality.png
+![Aggregate data quality results](screenshots/10-data-quality.png)
 
-screenshots/11-recommendation-analytics-aggregate.png
+![Recommendation screening funnel and score distribution for a fictional profile](screenshots/11-recommendation-analytics-aggregate.png)
 
 </details>
 
 <details>
 <summary>About NutriPath</summary>
 
-screenshots/12-about-nutripath.png
+![About NutriPath and research methodology](screenshots/12-about-nutripath.png)
 
 </details>
 
 ---
 
-## System Architecture
+## System architecture
 
 ```mermaid
 flowchart LR
-    A[Nutrition Dataset] --> B[Data Cleaning & Validation]
-    B --> C[MySQL Database]
-    C --> D[Analytics Engine]
-    D --> E[Recommendation System]
-    D --> F[Interactive Dashboards]
-    E --> F
+    A[INDB source workbooks] --> B[Validate and clean in pandas]
+    B --> C[Local CSVs and quality checks]
+    C --> D[MySQL recipe tables]
+    D --> E[Read-only analytics snapshot]
+    D --> F[Screen recipes and apply dietary filters]
+    G[Submitted profile] --> H[Existing references and energy calculation]
+    H --> I[Weighted recommendations and serving contribution]
+    F --> I
+    E --> J[Streamlit dashboard]
+    I --> J
 ```
 
 ---

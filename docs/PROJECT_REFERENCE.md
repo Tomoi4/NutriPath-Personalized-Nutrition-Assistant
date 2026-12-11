@@ -289,27 +289,47 @@ python -s -B -m pip check
 python -s -B -m pytest -q -p no:cacheprovider tests
 ```
 
-## Application screenshots
+## Application Screenshots
 
-![Analytics](screenshots/05-analytics-overview.png)
+![Analytics Overview](screenshots/05-analytics-overview.png)
 
 <details>
-<summary>Authentication and health assessment</summary>
+<summary>Authentication and Health Assessment</summary>
 
-![Login with empty credentials](docs/screenshots/01-login.png)
+![Login with empty credentials](screenshots/01-login.png)
 
-![BMI and energy estimates for a fictional demonstration profile](docs/screenshots/02.1-health-and-nutrition.png)
+![BMI and energy estimates for a fictional demonstration profile](screenshots/02.1-health-and-nutrition.png)
 
-![Daily nutrient references for a fictional demonstration profile](docs/screenshots/02.2-health-and-nutrition.png)
+![Daily nutrient references for a fictional demonstration profile](screenshots/02.2-health-and-nutrition.png)
 
 </details>
 
 <details>
-<summary>Personalized recommendations and recipe discovery</summary>
+<summary>Personalized Recommendations and Recipe Discovery</summary>
 
-![Personalized recommendation controls and fictional saved assessment](docs/screenshots/03.1-personalized-recipes-public.png)
+![Personalized recommendation controls and fictional saved assessment](screenshots/03.1-personalized-recipes-public.png)
 
-![Indian recipe explorer controls](docs/screenshots/04.1-recipe-explorer-public.png)
+![Indian recipe explorer controls](screenshots/04.1-recipe-explorer-public.png)
+
+</details>
+
+<details>
+<summary>Statistical Analysis and Data Quality</summary>
+
+![Nutrient distributions](screenshots/06-nutrient-distributions.png)
+
+![Dietary category analysis](screenshots/07-dietary-categories.png)
+
+![Aggregate data quality results](screenshots/10-data-quality.png)
+
+![Recommendation screening funnel and score distribution for a fictional profile](screenshots/11-recommendation-analytics-aggregate.png)
+
+</details>
+
+<details>
+<summary>About NutriPath</summary>
+
+![About NutriPath and research methodology](screenshots/12-about-nutripath.png)
 
 </details>
 

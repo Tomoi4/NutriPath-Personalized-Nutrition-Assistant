@@ -197,12 +197,25 @@ For complete technical documentation, methodology, database design, recommendati
 
 ---
 
-## Data Sources & References
+## References
 
-- Indian Nutrient Databank (INDB)
-- ICMR-NIN Dietary Reference Standards
-- USDA FoodData Central
-- UK Composition of Foods Integrated Dataset (CoFID)
+### Data Sources
+
+- Indian Nutrient Databank (INDB): https://github.com/lindsayjaacks/Indian-Nutrient-Databank-INDB-
+
+- Anuvaad Indian Nutrient Databank Portal: https://www.anuvaad.org.in/indian-nutrient-databank/
+
+### Nutrition References
+
+- ICMR-NIN Recommended Dietary Allowances: https://www.fssai.gov.in/upload/advisories/2022/03/62414c50d2342Direction_RDA_03_02_2022.pdf
+
+- Mifflin-St Jeor Energy Equation: https://pubmed.ncbi.nlm.nih.gov/2305711/
+
+### Food Composition References
+
+- USDA FoodData Central: https://fdc.nal.usda.gov/
+
+- UK Composition of Foods Integrated Dataset (CoFID): https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
 
 ---
 

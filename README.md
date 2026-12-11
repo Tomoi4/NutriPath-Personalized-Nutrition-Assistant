@@ -63,52 +63,100 @@ NutriPath provides an end-to-end nutrition analytics platform featuring:
 - Designed a structured MySQL database for nutrition and recipe management.
 
 ---
-
 ## Application Screenshots
 
-![Analytics Overview](screenshots/05-analytics-overview.png)
+### 📊 Analytics Dashboard Overview
 
-<details>
-<summary>Authentication and Health Assessment</summary>
+The central dashboard provides insights into nutrient distributions, dietary categories, recommendation performance, and data quality monitoring.
 
-![Login with empty credentials](screenshots/01-login.png)
-
-![BMI and energy estimates for a fictional demonstration profile](screenshots/02.1-health-and-nutrition.png)
-
-![Daily nutrient references for a fictional demonstration profile](screenshots/02.2-health-and-nutrition.png)
-
-</details>
-
-<details>
-<summary>Personalized Recommendations and Recipe Discovery</summary>
-
-![Personalized recommendation controls and fictional saved assessment](screenshots/03.1-personalized-recipes-public.png)
-
-![Indian recipe explorer controls](screenshots/04.1-recipe-explorer-public.png)
-
-</details>
-
-<details>
-<summary>Statistical Analysis and Data Quality</summary>
-
-![Nutrient distributions](screenshots/06-nutrient-distributions.png)
-
-![Dietary category analysis](screenshots/07-dietary-categories.png)
-
-![Aggregate data quality results](screenshots/10-data-quality.png)
-
-![Recommendation screening funnel and score distribution for a fictional profile](screenshots/11-recommendation-analytics-aggregate.png)
-
-</details>
-
-<details>
-<summary>About NutriPath</summary>
-
-![About NutriPath and research methodology](screenshots/12-about-nutripath.png)
-
-</details>
+<p align="center">
+  <img src="docs/screenshots/05-analytics-overview.png" width="1000"/>
+</p>
 
 ---
+
+### 🧍 Health & Nutrition Assessment
+
+Users can calculate BMI, estimate calorie requirements, and view personalised nutrition information.
+
+<p align="center">
+  <img src="docs/screenshots/02.1-health-and-nutrition.png" width="1000"/>
+</p>
+
+---
+
+### 🥗 Personalised Recommendations
+
+The recommendation engine suggests recipes based on nutritional requirements and dietary preferences while providing explainable recommendation logic.
+
+<p align="center">
+  <img src="docs/screenshots/03.1-personalized-recipes-public.png" width="1000"/>
+</p>
+
+---
+
+### 🍽️ Recipe Discovery & Exploration
+
+Users can explore Indian recipes, apply dietary filters, and compare nutritional characteristics across food categories.
+
+<p align="center">
+  <img src="docs/screenshots/04.1-recipe-explorer-public.png" width="1000"/>
+</p>
+
+---
+
+### ✅ Data Quality Analysis
+
+The platform includes data quality reporting to improve the transparency and reliability of analytical insights.
+
+<p align="center">
+  <img src="docs/screenshots/10-data-quality.png" width="1000"/>
+</p>
+
+---
+
+## Additional Screenshots
+
+<details>
+<summary><strong>Click to view all screenshots</strong></summary>
+
+### Login Page
+
+<p align="center">
+  <img src="docs/screenshots/01-login.png" width="1000"/>
+</p>
+
+### Nutrition Reference Dashboard
+
+<p align="center">
+  <img src="docs/screenshots/02.2-health-and-nutrition.png" width="1000"/>
+</p>
+
+### Nutrient Distribution Analysis
+
+<p align="center">
+  <img src="docs/screenshots/06-nutrient-distributions.png" width="1000"/>
+</p>
+
+### Dietary Category Analysis
+
+<p align="center">
+  <img src="docs/screenshots/07-dietary-categories.png" width="1000"/>
+</p>
+
+### Recommendation Analytics
+
+<p align="center">
+  <img src="docs/screenshots/11-recommendation-analytics-aggregate.png" width="1000"/>
+</p>
+
+### About NutriPath
+
+<p align="center">
+  <img src="docs/screenshots/12-about-nutripath.png" width="1000"/>
+</p>
+
+</details>
 
 ## System architecture
 

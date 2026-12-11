@@ -107,7 +107,7 @@ NutriPath provides an end-to-end nutrition analytics platform featuring:
 
 ### Analytics Dashboard Overview
 
-The central dashboard provides insights into nutrition metrics, dietary categories, recommendation performance, and data quality.
+The main analytics dashboard provides insights into nutrient distributions, dietary categories, recommendation performance, and data quality monitoring.
 
 ![Analytics Overview](screenshots/05-analytics-overview.png)
 
@@ -115,33 +115,33 @@ The central dashboard provides insights into nutrition metrics, dietary categori
 
 ### Health & Nutrition Assessment
 
-Users can calculate BMI, estimate calorie requirements, and view personalised nutrition information.
+Users can calculate BMI, estimate calorie requirements, and view recommended nutritional targets.
 
-![BMI and Nutrition Assessment](screenshots/02.1-health-and-nutrition.png)
-
----
-
-### Personalised Recommendations
-
-The recommendation engine suggests recipes based on nutritional requirements and dietary preferences.
-
-![Personalised Recommendations](screenshots/03.1-personalized-recipes-public.png)
+![Health Assessment](screenshots/02.1-health-and-nutrition.png)
 
 ---
 
-### Recipe Explorer
+### Personalized Recommendations
 
-Users can discover Indian recipes and compare nutritional characteristics.
+The recommendation engine suggests recipes based on nutritional requirements and dietary preferences while providing explainable recommendation logic.
+
+![Personalized Recommendations](screenshots/03.1-personalized-recipes-public.png)
+
+---
+
+### Recipe Discovery
+
+Users can explore recipes, apply dietary filters, and compare nutritional characteristics across food categories.
 
 ![Recipe Explorer](screenshots/04.1-recipe-explorer-public.png)
 
 ---
 
-### Data Quality Analysis
+### Data Quality & Coverage Analysis
 
-The data quality dashboard provides transparency into coverage, missing values, and dataset reliability.
+The platform includes data quality reporting to improve the transparency and reliability of analytical insights.
 
-![Data Quality Dashboard](screenshots/10-data-quality.png)
+![Data Quality](screenshots/10-data-quality.png)
 
 ---
 
@@ -150,9 +150,9 @@ The data quality dashboard provides transparency into coverage, missing values, 
 <details>
 <summary>View Additional Screenshots</summary>
 
-### Login Page
+### User Login
 
-![Login Screen](screenshots/01-login.png)
+![Login](screenshots/01-login.png)
 
 ### Nutrition Reference Dashboard
 
